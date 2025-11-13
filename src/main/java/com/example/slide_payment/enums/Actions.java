@@ -1,0 +1,41 @@
+package com.example.slide_payment.enums;
+
+public enum Actions {
+    SEND_MESSAGE, //Send message to all users
+    SEND_MESSAGE_CONFIRM, //Confirm sending message to all users
+    BALANCE_FILL,
+    SUBSCRIPTION,
+    SUBSCRIBE,
+    BALANCE_FILL_PAYMENT,
+    BALANCE_FILL_CHAT_ID,
+    BALANCE_FILL_CONFIRM,
+    INVITE,
+    SET_PRICE,
+    DELETE_CHANNEL,
+    DELETE_CHANNEL_TYPE,
+    DELETE_CHANNEL_SELECT,
+    DELETE_CHANNEL_CONFIRM,
+    DELETE_CHANNEL_USER_TYPE,
+    SET_CHANNEL_TYPE,
+    SET_USER_TYPE,
+    SET_CHANNEL_NAME,
+    SET_CHANNEL_LINK,
+    PAYMENT_CONFIRM,
+    PAYMENT_CANCEL,
+    PAYMENT_BILL, //Confirm or cancel payment bill(for admin)
+    CONFIRM_JOIN_CHANNEL,
+    CONFIRM_JOIN_BONUS_CHANNEL,
+    CONSTANT,
+    CHAT_GPT,
+    ORDER,
+    ORDER_LANGUAGE,
+    ORDER_FIO,
+    ORDER_TEACHER_FIO,
+    ORDER_THEME,
+    ORDER_PLAN_REQUEST,
+    ORDER_PLAN,
+    ORDER_TEMPLATE,
+    ORDER_PAGES,
+    ORDER_CONFIRM,
+    BONUS_CHANNEL,
+}
